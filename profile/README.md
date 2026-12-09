@@ -10,7 +10,7 @@ We publish a growing series of open-source hardware demos built end-to-end with 
 
 | Repository | Domain | Description | License |
 | :--- | :--- | :--- | :--- |
-| [**siderix/soru**](https://github.com/siderix/soru) | 5G / Open RAN | **SORU** (*Software-defined Open Radio Unit*) — an O-RAN Split 7.2x Category A radio unit targeting AMD RFSoC FPGAs, compiled from standard Rust to Verilog with no hand-written RTL. | GPL-3.0-or-later\* |
+| [**siderix/soru**](https://github.com/siderix/soru) | Wireless | **SORU** (*Siderix O-RU*) — a 5G O-RAN Split 7.2x Category A radio unit targeting AMD RFSoC FPGAs, compiled from standard Rust to Verilog with no hand-written RTL. | GPL-3.0-or-later\* |
 | *More coming soon* | — | Additional open-source hardware demos built with Siderix are on the way. | — |
 
 \* *Some repositories include components under additional licenses for ecosystem compatibility (for example, Linux kernel drivers under GPL-2.0). See each repository's `LICENSE` file for details.*
